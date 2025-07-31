@@ -37,8 +37,7 @@ class AppService {
     userInternalServer.value = storageService.useInternalServer;
     autoStartServer.value = storageService.autoStartServer;
     invertMouseScroll.value = storageService.invertMouseScroll;
-    enableBluetoothMode.value = Capabilities.supportsBleConnection &&
-        storageService.enableBluetoothConnection;
+    enableBluetoothMode.value = true;
     androidConnection.value = storageService.androidConnection;
     trackUsbConnectedDevices.value = storageService.trackUsbConnectedDevices;
 
